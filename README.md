@@ -1,16 +1,42 @@
-# React + Vite
+🌤️ Weather App
+A simple and clean weather application built with React and WeatherAPI that shows real-time weather information for any city in the world.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+✨ Features
+🔍 Search weather by city name
+🌡️ Shows current temperature in °C
+💧 Humidity percentage
+💨 Wind speed in kph
+👁️ Visibility in km
+🌤️ Weather condition with icon
+🌡️ Feels like temperature
+⌨️ Press Enter or click Search to search
+❌ Error handling for invalid city names
 
-Currently, two official plugins are available:
+🛠️ Built With
+React.js - Frontend framework
+Vite - Build tool
+Axios - HTTP client
+WeatherAPI - Weather data API
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🧠 What I Learned
+Building custom React hooks (useWeather)
+Fetching data from real APIs using Axios
+Handling loading and error states
+Using environment variables with Vite
+Component based architecture in React
+Git & GitHub workflow
 
-## React Compiler
+🔮 Future Improvements
+[ ] Recent searches history
+[ ] Dynamic background based on weather
+[ ] 7-day weather forecast
+[ ] Celsius / Fahrenheit toggle
+[ ] Favorite cities list
+[ ] Dark mode 🌙
+👨‍💻 Author
+Abhishek Tripathi
+GitHub: @YourUsername
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📄 License
+This project is open source and available under the MIT License.
+⭐ If you like this project, give it a star on GitHub!

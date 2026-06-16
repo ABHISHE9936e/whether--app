@@ -1,7 +1,7 @@
-#🌤️ Weather App
+# 🌤️ Weather App
 A simple and clean weather application built with React and WeatherAPI that shows real-time weather information for any city in the world.
 
-#✨ Features
+# ✨ Features
 🔍 Search weather by city name
 🌡️ Shows current temperature in °C
 💧 Humidity percentage
@@ -12,13 +12,13 @@ A simple and clean weather application built with React and WeatherAPI that show
 ⌨️ Press Enter or click Search to search
 ❌ Error handling for invalid city names
 
-#🛠️ Built With
+# 🛠️ Built With
 React.js - Frontend framework
 Vite - Build tool
 Axios - HTTP client
 WeatherAPI - Weather data API
 
-#🧠 What I Learned
+# 🧠 What I Learned
 Building custom React hooks (useWeather)
 Fetching data from real APIs using Axios
 Handling loading and error states
@@ -26,17 +26,18 @@ Using environment variables with Vite
 Component based architecture in React
 Git & GitHub workflow
 
-#🔮 Future Improvements
+# 🔮 Future Improvements
 [ ] Recent searches history
 [ ] Dynamic background based on weather
 [ ] 7-day weather forecast
 [ ] Celsius / Fahrenheit toggle
 [ ] Favorite cities list
 [ ] Dark mode 🌙
-👨‍💻 Author
+
+# 👨‍💻 Author
 Abhishek Tripathi
 GitHub: @YourUsername
 
-#📄 License
+# 📄 License
 This project is open source and available under the MIT License.
 ⭐ If you like this project, give it a star on GitHub!
